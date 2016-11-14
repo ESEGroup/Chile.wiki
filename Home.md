@@ -1,4 +1,4 @@
-# Sistema de Agendamento de Mantenção de Equipamentos da UFRJ
+# Sistema de Gerenciamento de Manutenção Preventiva de Equipamentos da UFRJ
 
 ## [Documentação](https://github.com/ESEGroup/Chile/tree/master/docs)
 
