@@ -1,3 +1,4 @@
+#ConsertaAê Wiki
 ## Visão Geral do Projeto
 
 Há o problema da ocorrência de defeitos inesperados em equipamentos da UFRJ que servem como base para aulas e pesquisas científicas alinhada a uma falta de controle dos equipamentos que estão há tempos sem manutenção/aprimoramento de forma preventiva. Isso tem como impacto a indisponibilização de equipamentos quando mais necessitados sem a possibilidade de substituição destes.
