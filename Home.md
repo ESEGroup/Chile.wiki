@@ -1,5 +1,5 @@
 # Sistema de Agendamento de Mantenção de Equipamentos da UFRJ
----
+
 ## [Documentação](https://github.com/ESEGroup/Chile/tree/master/docs)
 
 ### Requisitos
@@ -21,7 +21,3 @@
 ## Outros Links
 
 [Pasta no Google Drive](https://drive.google.com/drive/folders/0B02Rb_s3b32eTDRMWjNqa2lGRUk?usp=sharing) (Necessário entrar com PoliMail)
-
-
-
-
