@@ -18,6 +18,10 @@
 
 [Modelo do Banco de Dados (.mwv)](https://github.com/ESEGroup/Chile/blob/master/docs/db-model/manutencao-ufrj.mwb)
 
+## Outros Links
+
+[Pasta no Google Drive](https://drive.google.com/drive/folders/0B02Rb_s3b32eTDRMWjNqa2lGRUk?usp=sharing) (Necessário entrar com PoliMail)
+
 
 
 
