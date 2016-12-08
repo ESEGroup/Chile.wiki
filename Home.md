@@ -20,6 +20,9 @@ A proposta desse projeto é a criação de um sistema que gerencie a manutençã
 
 [Projeto StarUML contendo diagramas (.mwb)](https://github.com/ESEGroup/Chile/blob/master/docs/user-cases/consertaAe-diagrams.mwb)
 
+### Testes
+
+[Plano de Testes v.1 (.pdf)](https://github.com/ESEGroup/Chile/blob/master/docs/PlanodeTestesv1.pdf)
 
 ### Modelos
 
