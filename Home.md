@@ -16,7 +16,7 @@ A proposta desse projeto é a criação de um sistema que gerencie a manutençã
 
 [Diagrama Casos de Uso v.4 (.jpg)](https://github.com/ESEGroup/Chile/blob/master/docs/DiagramaCasosdeUsov4.jpg)
 
-[Especificação Casos de Uso v.4 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/DiagramaCasosdeUsov4.jpg)
+[Especificação Casos de Uso v.4 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/EspecificacaoCasosdeUsov4.docx)
 
 [Projeto StarUML contendo diagramas (.mwb)](https://github.com/ESEGroup/Chile/blob/master/docs/Diagramas.mwb)
 
