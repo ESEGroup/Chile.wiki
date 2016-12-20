@@ -10,15 +10,15 @@ A proposta desse projeto é a criação de um sistema que gerencie a manutençã
 ## [Documentação](https://github.com/ESEGroup/Chile/tree/master/docs)
 
 ### Requisitos
-[Documento de Requisitos v.5 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/requirements/DocumentodeRequisitosv5.docx)
+[Documento de Requisitos v.5 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/DocumentodeRequisitosv5.docx)
 
 ### Casos de Uso
 
-[Diagrama Casos de Uso v.4 (.jpg)](https://github.com/ESEGroup/Chile/blob/master/docs/user-cases/DIAGRAMA_UC_v4.jpg)
+[Diagrama Casos de Uso v.4 (.jpg)](https://github.com/ESEGroup/Chile/blob/master/docs/DiagramaCasosdeUsov4.jpg)
 
-[Especificação Casos de Uso v.4 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/user-cases/EspecificacaoCasosdeUsov4.docx)
+[Especificação Casos de Uso v.4 (.docx)](https://github.com/ESEGroup/Chile/blob/master/docs/DiagramaCasosdeUsov4.jpg)
 
-[Projeto StarUML contendo diagramas (.mwb)](https://github.com/ESEGroup/Chile/blob/master/docs/user-cases/consertaAe-diagrams.mwb)
+[Projeto StarUML contendo diagramas (.mwb)](https://github.com/ESEGroup/Chile/blob/master/docs/Diagramas.mwb)
 
 ### Testes
 
@@ -26,9 +26,9 @@ A proposta desse projeto é a criação de um sistema que gerencie a manutençã
 
 ### Modelos
 
-[Modelo do Banco de Dados (.pdf)](https://github.com/ESEGroup/Chile/blob/master/docs/db-model/manutencao-ufrj.pdf)
+[Modelo do Banco de Dados (.png)](https://github.com/ESEGroup/Chile/blob/master/docs/modelo-db.png)
 
-[Modelo do Banco de Dados (.mwv)](https://github.com/ESEGroup/Chile/blob/master/docs/db-model/manutencao-ufrj.mwb)
+[Modelo do Banco de Dados (.mwv)](https://github.com/ESEGroup/Chile/blob/master/docs/DiagramaDatabase.mwb)
 
 ## Outros Links
 
